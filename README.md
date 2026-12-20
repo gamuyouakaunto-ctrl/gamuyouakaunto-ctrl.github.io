@@ -1,0 +1,1 @@
+# gamuyouakaunto-ctrl.github.io
